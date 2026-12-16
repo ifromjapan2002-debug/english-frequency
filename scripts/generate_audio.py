@@ -9,7 +9,7 @@ import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "audio" / "kokoro-v1"
-VOICES = {"en-GB": ("b", "bm_george"), "en-US": ("a", "am_michael")}
+VOICES = {"en-GB": ("b", "bf_emma"), "en-US": ("a", "af_heart")}
 SAMPLE_RATE = 24000
 TEST_TEXT = "Hi! I think you're right. What are you going to do today?"
 RECIPE = "kokoro-0.9.4:24000:64k:v1"
